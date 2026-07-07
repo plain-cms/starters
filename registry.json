@@ -1,0 +1,128 @@
+[
+  {
+    "id": "bistro",
+    "title": "Bistro",
+    "description": "A restaurant and café theme built around one object: the menu. Condensed signage caps over a warm text serif, bottle green and a glass of wine for color, and a printed-card carte with dot leaders and tabular prices — turning chalkboard-dark after hours.",
+    "category": "Restaurant",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/bistro"
+  },
+  {
+    "id": "cause",
+    "title": "Cause",
+    "description": "A trust-first theme for nonprofits and charities. The signature is the mission hero: one human photograph, one impact number set huge in warm ochre, one verb — then a donate button. Deep teal on white, generous space, zero decoration; every element is content.",
+    "category": "Nonprofit",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/cause"
+  },
+  {
+    "id": "encore",
+    "title": "Encore",
+    "description": "A band & artist theme: stage-light magenta on warm near-black, heavy uppercase display type. The signature is the tour-dates list — big scannable rows with ticket buttons and sold-out strikes, dark-first with a real daylight scheme.",
+    "category": "Music",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/encore"
+  },
+  {
+    "id": "folio",
+    "title": "Folio",
+    "description": "The résumé theme: one strong hire-me page plus an experience record that IS the CV. White paper, graphite ink, a single steel-blue accent — and a print stylesheet tuned so the whole record lands on one sheet of A4.",
+    "category": "Résumé",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/folio"
+  },
+  {
+    "id": "form",
+    "title": "Form",
+    "description": "A fitness & yoga studio theme: chalk-white ground, charcoal ink, one coral-red accent with gym-signage energy. The signature is the timetable — big tabular times you can read at arm's length on a phone, day blocks that never scroll sideways, and a print layout that pins to the fridge.",
+    "category": "Fitness",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/form"
+  },
+  {
+    "id": "gazette",
+    "title": "Gazette",
+    "description": "A modern digital newsroom theme for local papers and topical magazines. The signature is the front page: a CSS-grid hierarchy that lets twelve stories breathe — one lead, a tier of secondaries, and a compact brief list — under bold sans headlines, a serif reading column, and a press-blue masthead rule.",
+    "category": "News & magazine",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/gazette"
+  },
+  {
+    "id": "keys",
+    "title": "Keys",
+    "description": "The estate-agent theme: photo-first listing cards on clean white with agency-board green, each flying a corner status flag — For sale, Under offer, Sold — price first and biggest in tabular figures. The phone number rides the masthead and every property ends in an inquiry CTA, because listings exist to make the phone ring.",
+    "category": "Real estate",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/keys"
+  },
+  {
+    "id": "launch",
+    "title": "Launch",
+    "description": "A startup & SaaS marketing theme: product hero with a real screenshot slot in a CSS browser frame, feature sections, pricing from a data file. The signature is the changelog timeline — proof of life, one node per release.",
+    "category": "Startup & SaaS",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/launch"
+  },
+  {
+    "id": "letters",
+    "title": "Letters",
+    "description": "A newsletter and essay theme: book-serif body type on cool paper white, a sealing-wax red accent, and a subscribe slot that works with any form endpoint. The signature is the archive — every essay set like a line in a book's table of contents, numbered, dot-leadered out to its date.",
+    "category": "Newsletter",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/letters"
+  },
+  {
+    "id": "manual",
+    "title": "Manual",
+    "description": "A documentation theme built like an engineering handbook: numbered section index in a persistent sidebar, a title-block breadcrumb on every page, and prev/next sequence links. Cool gray paper, process-blue links, one amber wayfinding marker. Signature: you always know exactly where you are.",
+    "category": "Documentation",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/manual"
+  },
+  {
+    "id": "practice",
+    "title": "Practice",
+    "description": "A calm theme for a medical or dental clinic: soft clinical white, one blue-green accent, oversized legible type and big tap targets for anxious visitors in a hurry. The signature is the quiet hours/phone/emergency strip under the masthead — presence, not pursuit.",
+    "category": "Clinic",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/practice"
+  },
+  {
+    "id": "studio",
+    "title": "Studio",
+    "description": "A white-cube portfolio theme for designers and photographers. The signature is a full-bleed project grid with near-invisible chrome: gallery-label typography, one red dot of color, and images that carry the page.",
+    "category": "Portfolio",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/studio"
+  },
+  {
+    "id": "terminal",
+    "title": "Terminal",
+    "description": "A dark-first developer blog: deep blue-charcoal, amber CRT phosphor accent, mono chrome over a humanist reading column. The signature is the code — framed blocks with a language badge, copy button, and a changelog-style archive.",
+    "category": "Developer",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/terminal"
+  },
+  {
+    "id": "toolbox",
+    "title": "Toolbox",
+    "description": "A trades & local-services theme: workwear navy and hi-vis yellow, condensed signage headings, job-sheet mono prices. The signature is the sticky call-now bar on mobile — one tap from problem to phone call.",
+    "category": "Trades & services",
+    "repo": "plain-cms/plain",
+    "ref": "main",
+    "path": "themes/toolbox"
+  }
+]
